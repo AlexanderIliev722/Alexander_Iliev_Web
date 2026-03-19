@@ -12,7 +12,6 @@ document.addEventListener('DOMContentLoaded', () => {
         if (targetSection) targetSection.classList.add('active-section');
         if (clickedBtn) clickedBtn.classList.add('active');
 
-        // Reset contact form visibility when returning to Cover Letter
         if (tabId === 'cover-letter' && contactForm && successMsg) {
             contactForm.style.display = 'block';
             successMsg.style.display = 'none';
@@ -22,7 +21,6 @@ document.addEventListener('DOMContentLoaded', () => {
         if (isUserClick) window.scrollTo(0, 0);
     }
 
-    // Contact form submission → Firestore + Formspree
     if (contactForm) {
         contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();

@@ -19,7 +19,6 @@
 
     <main class="container">
 
-        <!-- ==================== COVER LETTER ==================== -->
         <div id="cover-letter" class="section">
             <h1><span class="prompt">guest@ibm-server:~$</span> cat cover_letter.txt</h1>
             <h2>Уважаеми екип на IBM,</h2>
@@ -36,7 +35,7 @@
             <ul>
                 <li><strong>Аналитично мислене:</strong> Умея да дебъгвам и да проследявам логиката на процесите.</li>
                 <li><strong>Проактивност:</strong> Вместо стандартен документ, реших да демонстрирам базови умения като
-                    хостна това сайтче чрез Netlify.</li>
+                    хостна това сайтче чрез Firebase.</li>
                 <li><strong>Нагласа за автоматизация:</strong> Вярвам, че ако едно системно действие трябва да се
                     повтори повече от два пъти, то трябва да бъде автоматизирано.</li>
                 <li><strong>Гъвкавост:</strong> Като студент, опцията ви за <strong>непълно работно време (20
@@ -56,7 +55,6 @@
                     height="40" style="margin-left: 15px;" loading="lazy">
             </div>
 
-            <!-- Contact form -->
             <div id="contact-area">
                 <form id="contact" name="contact" action="https://formspree.io/f/xgonrgrw" method="POST">
                     <label for="field-name">Вашето име / Отдел:</label>
@@ -81,15 +79,14 @@
             <img src="white_feather.png" alt="Cover Letter Mascot" class="absolute-image" loading="lazy">
         </div>
 
-        <!-- ==================== RESUME ==================== -->
         <div id="resume" class="section">
             <h1><span class="prompt">guest@ibm-server:~$</span> ./view_resume.sh</h1>
 
             <h2><span class="keyword">Профил:</span> Александър Илиев</h2>
-            <p>Студент с фокус върху компютърни науки, търсещ развитие в сферата на Автоматизацията, DevOps и
+            <p>Студент с фокус върху компютърни науки, търсещ развитие в сферата на автоматизацията, DevOps и
                 поддръжката на облачни инфраструктури. Обучавал се в академиите на SoftUni и DevStyler. Личност със
                 силно желание да приложи знанията си по програмиране, осигуряване на качеството и бази данни в
-                професионална среда. Ангажиран с непрекъснато обучение и преход към Автоматизирано тестване и DevOps
+                професионална среда. Ангажиран с непрекъснато обучение и преход към автоматизирано тестване и DevOps
                 интеграция.</p>
 
             <h2><span class="keyword">Образование</span></h2>
@@ -108,7 +105,6 @@
                 target="_blank" rel="noopener noreferrer" class="download-link">> download_cv.pdf</a>
         </div>
 
-        <!-- ==================== ARCHITECTURE ==================== -->
         <div id="architecture" class="section">
             <h1><span class="prompt">guest@ibm-server:~$</span> ./inspect_architecture.sh</h1>
             <p>За да демонстрирам практическия си интерес към технологиите, реших да изградя тази кандидатура като
@@ -150,7 +146,6 @@
 
     </main>
 
-    <!-- Firebase SDK (CDN) -->
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
         import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-analytics.js";
@@ -165,15 +160,11 @@
             appId: "1:1042460445733:web:c83ed976589ecbdff0c3cc",
             measurementId: "G-N1577VZNLL"
         };
-
         const app = initializeApp(firebaseConfig);
         const analytics = getAnalytics(app);
         const db = getFirestore(app);
-
-        // Expose Firestore functions globally for script.js
         window.firebaseDB = { db, collection, addDoc, serverTimestamp };
     </script>
-
     <script src="script.js"></script>
 </body>
 

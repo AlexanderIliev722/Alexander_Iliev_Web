@@ -28,7 +28,6 @@
     }
 }
 
-/* За съвсем малки екрани (телефони) */
 @media (max-width: 480px) {
     .nav-btn {
         padding: 8px 10px;
